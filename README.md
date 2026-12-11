@@ -15,5 +15,8 @@ A wrist-camera manipulation policy that encodes the image only at sparse anchors
 **[Autonomous Delivery Robot System](https://github.com/shureduan/Autonomous_Delivery_Robot_System)**
 A Unity-based multi-floor construction-site delivery robot system, connecting semantic topology, Theta* planning, capacity-constrained multi-trip scheduling, and Pure Pursuit execution, with a separate SAC study of local recovery.
 
+**[Chunk Trajectory Error](https://github.com/shengqu12/chunk-trajectory-error)**
+A collaborative study of simulator-labelled trajectory-error critics for MLP and flow-matching policies, showing that accurate drift prediction does not necessarily improve closed-loop task success.
+
 **[F1TENTH: Human Prior Knowledge Defense Route Generation](https://github.com/shureduan/F1tenth_team11_final_project)**
 Learns an offline per-segment defensive preference from track geometry and human racing priors, then executes it online as an explicit blocking objective inside a constrained NMPC controller.
